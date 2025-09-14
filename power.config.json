@@ -1,0 +1,12 @@
+{
+  "appId": "a3d49528-5442-4bb4-a6d9-c7721d55c95c",
+  "appDisplayName": "LoanerApp",
+  "description": null,
+  "environmentId": "d61e59b1-ba37-e7ab-b9b3-390ccdf8cb00",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "logoPath": "Default",
+  "localAppUrl": "http://localhost:3000/",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}

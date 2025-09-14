@@ -1,0 +1,9 @@
+
+.form-check-input:checked{
+  background-color:#0b2d71 !important; 
+  border-color: #0b2d71 !important; 
+}
+
+main.container {
+  min-height: 75vh !important;
+}
